@@ -1,0 +1,12 @@
+
+# Ignorar arquivos de sistema e temporários
+/backups/*.sql
+/logs/*.log
+thumbs.db
+.DS_Store
+
+# Ignorar configurações locais específicas (opcional, dependendo da estratégia)
+# config/db_alice.php
+
+# Ignorar uploads pesados se desejar (opcional, mas recomendado para repos gratuitos)
+# /uploads/*
